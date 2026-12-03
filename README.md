@@ -32,3 +32,15 @@
 
 - GitHub: [Sanjita1821](https://github.com/Sanjita1821)
 - LinkedIn: Coming soon
+- 
+## Robotics Projects
+
+- **[Line Following Robot for Medicine Delivery](https://github.com/Sanjita1821/line-following-robot)**  
+  Arduino-based robot designed to follow a path while carrying medicines.
+
+- **[Ultrasonic Radar System](https://github.com/Sanjita1821/ultrasonic-radar-system)**  
+  Arduino-based object detection system using an ultrasonic sensor and servo motor.
+
+- **[Smart Blind Stick](https://github.com/Sanjita1821/smart-blind-stick)**  
+  Assistive device using sensors, buzzer and vibration motor for obstacle alerts.
+
