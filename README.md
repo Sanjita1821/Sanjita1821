@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**Sanjita1821/Sanjita1821** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Sanjita Guha! 👋
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech CSE (AI & Robotics) Student at K.R. Mangalam University, Gurugram
+- 🌱 Currently learning Python, Linux, Git and GitHub workflows
+- 🤖 Interested in Artificial Intelligence, Robotics and Software Development
+- 💡 Exploring technology through practical projects and hands-on learning
+
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Languages | Python (Beginner) |
+| Tools | Git, GitHub, VS Code |
+| Operating Systems | Linux |
+| Concepts | Shell Commands, File Systems, Git Workflows |
+
+## Featured Projects
+
+- **CSE103 Lab – Git Repositories**
+  - Learning Git, GitHub workflows and project documentation.
+
+## Currently Working On
+
+- Semester 1 programming and lab projects
+- Improving Python and problem-solving skills
+- Exploring AI and Robotics
+
+## Connect With Me
+
+- GitHub: [Sanjita1821](https://github.com/Sanjita1821)
+- LinkedIn: Coming soon
